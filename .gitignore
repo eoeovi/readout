@@ -1,0 +1,39 @@
+# Android / Gradle
+.gradle/
+.kotlin/
+build/
+local.properties
+*.iml
+.idea/
+app/.cxx/
+app/schemas/
+captures/
+*.apk
+*.aab
+
+# whisper.cpp 第三方源码（本地放置，不随仓库分发）
+app/src/main/cpp/whisper_ggml/
+app/src/main/cpp/whisper_src/
+app/src/main/cpp/whisper_include/
+
+# 本地工作区与 AI 协作记录
+.workbuddy/
+
+# 本地设计稿、过程文档、原型、截图与一次性实验产物
+docs/
+新概念英语点读/
+design-demos/
+screenshots/
+searched-images/
+archive/
+output/
+*.miora
+*.html
+*.pdf
+*.json
+
+# 绑定本机路径的脚本与一次性资源体检工具
+tools/
+
+# 测试临时产物
+tmp_*
